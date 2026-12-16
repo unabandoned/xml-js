@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.16](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.15...xml-js-v1.6.16) (2026-12-16)
+
+
+### Bug Fixes
+
+* stop dev-only commits from cutting releases ([#46](https://github.com/unabandoned/xml-js/issues/46)) ([1a2b5f4](https://github.com/unabandoned/xml-js/commit/1a2b5f44ff97ecbe556b18bd2f6c10d6065befb1))
+
 ## [1.6.15](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.14...xml-js-v1.6.15) (2026-09-22)
 
 
