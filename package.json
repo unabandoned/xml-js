@@ -51,7 +51,7 @@
   "bin": "./bin/cli.js",
   "types": "./types/index.d.ts",
   "engines": {
-    "node": ">=14"
+    "node": ">=22"
   },
   "publishConfig": {
     "access": "public",
@@ -64,7 +64,7 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "sax": "^1.2.4"
+    "sax": "^2.0.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
