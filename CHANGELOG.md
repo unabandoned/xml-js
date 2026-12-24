@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.16...xml-js-v2.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* require Node 22 and move to sax 2 ([#79](https://github.com/unabandoned/xml-js/issues/79))
+
+### Features
+
+* require Node 22 and move to sax 2 ([#79](https://github.com/unabandoned/xml-js/issues/79)) ([b663efc](https://github.com/unabandoned/xml-js/commit/b663efc4dd04e63ccbcad29185563f49bb84a908))
+
 ## [1.6.16](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.15...xml-js-v1.6.16) (2026-12-24)
 
 
