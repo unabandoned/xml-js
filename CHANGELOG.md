@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.16](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.15...xml-js-v1.6.16) (2026-12-24)
+
+
+### Bug Fixes
+
+* accept CDATA outside a root element on sax 1.8 ([#78](https://github.com/unabandoned/xml-js/issues/78)) ([cafcf81](https://github.com/unabandoned/xml-js/commit/cafcf812fab4923fd81919d33280bc4126bb12a2))
+* stop dev-only commits from cutting releases ([#46](https://github.com/unabandoned/xml-js/issues/46)) ([1a2b5f4](https://github.com/unabandoned/xml-js/commit/1a2b5f44ff97ecbe556b18bd2f6c10d6065befb1))
+
 ## [1.6.15](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.14...xml-js-v1.6.15) (2026-09-22)
 
 
