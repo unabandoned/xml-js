@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/unabandoned/xml-js/compare/xml-js-v2.0.1...xml-js-v3.0.0) (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* ship only the library, the command line tool and the types ([#85](https://github.com/unabandoned/xml-js/issues/85))
+
+### Dependencies & maintenance
+
+* ship only the library, the command line tool and the types ([#85](https://github.com/unabandoned/xml-js/issues/85)) ([8ca3f1a](https://github.com/unabandoned/xml-js/commit/8ca3f1afd09b2b16f77992ada544b337e68bbbd6))
+
 ## [2.0.1](https://github.com/unabandoned/xml-js/compare/xml-js-v2.0.0...xml-js-v2.0.1) (2026-12-25)
 
 
