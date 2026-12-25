@@ -2,12 +2,9 @@
   "name": "@unabandoned/xml-js",
   "version": "2.0.1",
   "files": [
-    "CHANGELOG.md",
-    "index.js",
     "lib",
-    "bin",
-    "types",
-    "dist"
+    "bin/*.js",
+    "types/index.d.ts"
   ],
   "description": "A convertor between XML text and Javascript object / JSON text.",
   "repository": {
