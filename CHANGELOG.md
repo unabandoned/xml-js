@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/unabandoned/xml-js/compare/xml-js-v2.0.0...xml-js-v2.0.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* handle __proto__ and other built-in names in XML ([#81](https://github.com/unabandoned/xml-js/issues/81)) ([afbb02f](https://github.com/unabandoned/xml-js/commit/afbb02f07c572f464cf356b05184702a0478987c))
+
 ## [2.0.0](https://github.com/unabandoned/xml-js/compare/xml-js-v1.6.16...xml-js-v2.0.0) (2026-12-24)
 
 
